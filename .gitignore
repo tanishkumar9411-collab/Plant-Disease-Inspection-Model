@@ -1,0 +1,20 @@
+# Dataset directory (DO NOT UPLOAD 2GB+ TO GITHUB)
+plantvillage-dataset/
+
+# Kaggle credentials cache
+.kaggle/
+kaggle.json
+
+# Python byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+env/
+.env
